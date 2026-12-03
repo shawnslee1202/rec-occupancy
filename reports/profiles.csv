@@ -22,6 +22,7 @@ location_id,location,weekday,hour,mean_utilization,mean_people,n_hours,n_reading
 9274,Southside Strength & Conditioning Area,1,22,0.3433333333333333,103.0,1,1
 9274,Southside Strength & Conditioning Area,1,23,0.22666666666666666,68.0,1,1
 9274,Southside Strength & Conditioning Area,2,7,0.03,9.0,1,1
+9274,Southside Strength & Conditioning Area,2,8,0.14666666666666667,44.0,1,1
 9274,Southside Strength & Conditioning Area,2,10,0.21166666666666667,63.5,2,2
 9274,Southside Strength & Conditioning Area,2,11,0.26,78.0,1,1
 9274,Southside Strength & Conditioning Area,2,12,0.28,84.0,1,1
@@ -133,7 +134,7 @@ location_id,location,weekday,hour,mean_utilization,mean_people,n_hours,n_reading
 9276,Student Rec Center Strength & Conditioning,1,21,0.49,196.0,1,1
 9276,Student Rec Center Strength & Conditioning,1,22,0.19,76.0,2,2
 9276,Student Rec Center Strength & Conditioning,1,23,0.225,90.0,2,2
-9276,Student Rec Center Strength & Conditioning,2,7,0.0375,15.0,1,1
+9276,Student Rec Center Strength & Conditioning,2,7,0.065,26.0,2,2
 9276,Student Rec Center Strength & Conditioning,2,9,0.22125,88.5,2,2
 9276,Student Rec Center Strength & Conditioning,2,11,0.3475,139.0,1,1
 9276,Student Rec Center Strength & Conditioning,2,12,0.4275,171.0,1,1
