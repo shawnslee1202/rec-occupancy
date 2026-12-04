@@ -42,10 +42,11 @@ location_id,location,weekday,hour,mean_utilization,mean_people,n_hours,n_reading
 9274,Southside Strength & Conditioning Area,3,18,0.44,132.0,1,1
 9274,Southside Strength & Conditioning Area,3,21,0.25666666666666665,77.0,1,1
 9274,Southside Strength & Conditioning Area,3,22,0.28833333333333333,86.5,2,2
-9274,Southside Strength & Conditioning Area,3,23,0.13666666666666666,41.0,1,1
+9274,Southside Strength & Conditioning Area,3,23,0.14,42.0,2,2
 9274,Southside Strength & Conditioning Area,4,7,0.04666666666666667,14.0,1,1
 9274,Southside Strength & Conditioning Area,4,9,0.12,36.0,1,1
 9274,Southside Strength & Conditioning Area,4,10,0.14333333333333334,43.0,1,1
+9274,Southside Strength & Conditioning Area,4,11,0.22333333333333333,67.0,1,1
 9274,Southside Strength & Conditioning Area,4,13,0.26,78.0,1,1
 9274,Southside Strength & Conditioning Area,4,15,0.3055555555555556,91.66666666666667,3,3
 9274,Southside Strength & Conditioning Area,4,16,0.39,117.0,1,1
@@ -104,10 +105,11 @@ location_id,location,weekday,hour,mean_utilization,mean_people,n_hours,n_reading
 9275,Polo Road Strength & Conditioning,3,17,0.24933333333333332,62.333333333333336,3,3
 9275,Polo Road Strength & Conditioning,3,18,0.32,80.0,3,3
 9275,Polo Road Strength & Conditioning,3,19,0.172,43.0,1,1
-9275,Polo Road Strength & Conditioning,3,20,0.20400000000000001,51.0,2,2
+9275,Polo Road Strength & Conditioning,3,20,0.20933333333333334,52.333333333333336,3,3
 9275,Polo Road Strength & Conditioning,4,7,0.044,11.0,1,1
 9275,Polo Road Strength & Conditioning,4,9,0.072,18.0,1,1
 9275,Polo Road Strength & Conditioning,4,10,0.216,54.0,1,1
+9275,Polo Road Strength & Conditioning,4,11,0.092,23.0,1,1
 9275,Polo Road Strength & Conditioning,4,13,0.204,51.0,1,1
 9275,Polo Road Strength & Conditioning,4,15,0.204,51.0,3,3
 9275,Polo Road Strength & Conditioning,4,16,0.20800000000000002,52.0,2,2
@@ -157,10 +159,11 @@ location_id,location,weekday,hour,mean_utilization,mean_people,n_hours,n_reading
 9276,Student Rec Center Strength & Conditioning,3,17,0.4525,181.0,1,1
 9276,Student Rec Center Strength & Conditioning,3,18,0.43374999999999997,173.5,2,2
 9276,Student Rec Center Strength & Conditioning,3,21,0.3325,133.0,2,2
-9276,Student Rec Center Strength & Conditioning,3,22,0.20249999999999999,81.0,3,3
+9276,Student Rec Center Strength & Conditioning,3,22,0.188125,75.25,4,4
 9276,Student Rec Center Strength & Conditioning,3,23,0.16999999999999998,68.0,2,2
 9276,Student Rec Center Strength & Conditioning,4,9,0.1675,67.0,1,1
 9276,Student Rec Center Strength & Conditioning,4,10,0.2375,95.0,1,1
+9276,Student Rec Center Strength & Conditioning,4,11,0.3275,131.0,1,1
 9276,Student Rec Center Strength & Conditioning,4,13,0.32,128.0,1,1
 9276,Student Rec Center Strength & Conditioning,4,15,0.3116666666666667,124.66666666666667,3,3
 9276,Student Rec Center Strength & Conditioning,4,16,0.335,134.0,1,1
