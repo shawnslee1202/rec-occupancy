@@ -118,6 +118,7 @@ location_id,location,hour_bin,utilization,people,capacity,n_readings,weekday,hou
 9274,Southside Strength & Conditioning Area,2026-12-05 10:00:00,0.17333333333333334,52.0,300.0,1,5,10
 9274,Southside Strength & Conditioning Area,2026-12-05 17:00:00,0.31,93.0,300.0,1,5,17
 9274,Southside Strength & Conditioning Area,2026-12-05 21:00:00,0.22333333333333333,67.0,300.0,1,5,21
+9274,Southside Strength & Conditioning Area,2026-12-06 15:00:00,0.14,42.0,300.0,1,6,15
 9275,Polo Road Strength & Conditioning,2026-10-22 17:00:00,0.228,57.0,250.0,1,3,17
 9275,Polo Road Strength & Conditioning,2026-10-23 20:00:00,0.2,50.0,250.0,1,4,20
 9275,Polo Road Strength & Conditioning,2026-10-26 09:00:00,0.172,43.0,250.0,1,0,9
@@ -303,3 +304,4 @@ location_id,location,hour_bin,utilization,people,capacity,n_readings,weekday,hou
 9276,Student Rec Center Strength & Conditioning,2026-12-05 11:00:00,0.2325,93.0,400.0,1,5,11
 9276,Student Rec Center Strength & Conditioning,2026-12-05 17:00:00,0.26,104.0,400.0,1,5,17
 9276,Student Rec Center Strength & Conditioning,2026-12-05 21:00:00,0.33,132.0,400.0,1,5,21
+9276,Student Rec Center Strength & Conditioning,2026-12-06 14:00:00,0.2475,99.0,400.0,1,6,14
