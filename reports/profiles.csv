@@ -42,7 +42,7 @@ location_id,location,weekday,hour,mean_utilization,mean_people,n_hours,n_reading
 9274,Southside Strength & Conditioning Area,3,13,0.33999999999999997,102.0,2,2
 9274,Southside Strength & Conditioning Area,3,17,0.3308333333333333,99.25,4,4
 9274,Southside Strength & Conditioning Area,3,18,0.44,132.0,1,1
-9274,Southside Strength & Conditioning Area,3,21,0.25666666666666665,77.0,1,1
+9274,Southside Strength & Conditioning Area,3,21,0.16666666666666666,50.0,2,2
 9274,Southside Strength & Conditioning Area,3,22,0.28833333333333333,86.5,2,2
 9274,Southside Strength & Conditioning Area,3,23,0.14,42.0,2,2
 9274,Southside Strength & Conditioning Area,4,7,0.04666666666666667,14.0,1,1
@@ -106,7 +106,7 @@ location_id,location,weekday,hour,mean_utilization,mean_people,n_hours,n_reading
 9275,Polo Road Strength & Conditioning,3,12,0.21600000000000003,54.0,2,2
 9275,Polo Road Strength & Conditioning,3,14,0.188,47.0,1,1
 9275,Polo Road Strength & Conditioning,3,17,0.24933333333333332,62.333333333333336,3,3
-9275,Polo Road Strength & Conditioning,3,18,0.32,80.0,3,3
+9275,Polo Road Strength & Conditioning,3,18,0.276,69.0,4,4
 9275,Polo Road Strength & Conditioning,3,19,0.172,43.0,1,1
 9275,Polo Road Strength & Conditioning,3,20,0.20933333333333334,52.333333333333336,3,3
 9275,Polo Road Strength & Conditioning,4,7,0.044,11.0,1,1
@@ -163,7 +163,7 @@ location_id,location,weekday,hour,mean_utilization,mean_people,n_hours,n_reading
 9276,Student Rec Center Strength & Conditioning,3,16,0.3725,149.0,2,2
 9276,Student Rec Center Strength & Conditioning,3,17,0.4525,181.0,1,1
 9276,Student Rec Center Strength & Conditioning,3,18,0.43374999999999997,173.5,2,2
-9276,Student Rec Center Strength & Conditioning,3,21,0.3325,133.0,2,2
+9276,Student Rec Center Strength & Conditioning,3,21,0.25833333333333336,103.33333333333333,3,3
 9276,Student Rec Center Strength & Conditioning,3,22,0.188125,75.25,4,4
 9276,Student Rec Center Strength & Conditioning,3,23,0.16999999999999998,68.0,2,2
 9276,Student Rec Center Strength & Conditioning,4,9,0.1675,67.0,1,1
