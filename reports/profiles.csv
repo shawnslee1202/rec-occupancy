@@ -9,6 +9,7 @@ location_id,location,weekday,hour,mean_utilization,mean_people,n_hours,n_reading
 9274,Southside Strength & Conditioning Area,0,20,0.32666666666666666,98.0,1,1
 9274,Southside Strength & Conditioning Area,0,22,0.38000000000000006,114.0,3,3
 9274,Southside Strength & Conditioning Area,0,23,0.27166666666666667,81.5,2,2
+9274,Southside Strength & Conditioning Area,1,7,0.023333333333333334,7.0,1,1
 9274,Southside Strength & Conditioning Area,1,9,0.14333333333333334,43.0,1,1
 9274,Southside Strength & Conditioning Area,1,10,0.345,103.5,2,2
 9274,Southside Strength & Conditioning Area,1,11,0.31666666666666665,95.0,1,1
