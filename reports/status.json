@@ -1,5 +1,5 @@
 {
-  "distinct_observations": 5494,
+  "distinct_observations": 5502,
   "zones": 71,
   "reset_rows": 193,
   "closed_rows": 431,
@@ -7,16 +7,16 @@
   "clean_rows": 342,
   "age_min_quantiles": {
     "0.0": 0.058150291442871094,
-    "0.5": 106.645616479218,
-    "0.9": 389.86393135786057,
+    "0.5": 106.64639130234718,
+    "0.9": 389.8637049123645,
     "0.95": 563.932683840394,
     "1.0": 1049574.2832832038
   },
   "first_poll": "2026-10-22T23:31:59.653251+00:00",
-  "last_poll": "2026-12-22T21:11:11.488832+00:00",
-  "successful_polls": 195,
+  "last_poll": "2026-12-23T01:25:34.916283+00:00",
+  "successful_polls": 196,
   "failed_polls": 2,
-  "days_with_polls": 60,
+  "days_with_polls": 61,
   "forecast_status": {
     "9274": "Need at least 42 days of eligible next-reading pairs",
     "9275": "Need at least 42 days of eligible next-reading pairs",
@@ -34,7 +34,7 @@
     "Weather uses only archived forecast vintages available at each origin; game dates are sourced and availability-gated."
   ],
   "max_collection_gap_minutes": 4320.5629192666665,
-  "gaps_over_30_minutes": 193,
+  "gaps_over_30_minutes": 194,
   "collection_warning": "Scheduled cadence is requested, not guaranteed. Missing intervals are not recovered.",
   "constraint_status": "Compare coverage and uncertainty bounds before ranking"
 }
